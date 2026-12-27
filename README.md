@@ -17,9 +17,11 @@
 
 ## My interest
 
-- **System** Gentoo Linux, LilithWM, Zsh, Git
-- **Web:** Astro, TypeScript, CSS, Markdown and forked from my brother.
+- **System** Gentoo Linux, LilithWM.
 - **Languages:** C++, Python.
+- **FOSS**
+- **Computer Science, Cybersecurity**
+- **CTF**
 
 ## Contact me
 
