@@ -18,7 +18,7 @@
   </p>
 </div>
 
-## My hobbies
+## My interest
 
 - **System** Gentoo Linux, LilithWM, Zsh, Git
 - **Web:** Astro, TypeScript, CSS, Markdown and forked from my brother.
