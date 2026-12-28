@@ -241,7 +241,7 @@ def build_header(mode: str, theme: dict, face: list[list[int]]) -> str:
         f'<text class="sans" x="{nx0}" y="330" font-size="24" font-weight="700" fill="{theme["text"]}">'
         f"Part-time Student · @awinphz-afk</text>\n"
         f'<text class="mono" x="{nx0}" y="366" font-size="16" fill="{theme["muted"]}">'
-        f"Linux · FOSS · Cybersecurity · awinphz@gmail.com</text>"
+        f"Linux · FOSS · Computer Science · Cybersecurity · awinphz@gmail.com</text>"
     )
     sweep = (
         f'<g clip-path="url(#nameClip)">'
