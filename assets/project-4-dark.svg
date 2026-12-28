@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="438" height="146" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    
+  </style>
+  <rect x="1" y="1" width="438" height="146" rx="12" fill="#0B0D18" stroke="#222742" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<text class="mono" x="22" y="34" font-size="15.5" font-weight="700" fill="#F4F5FC">ctf-notes</text><rect x="330" y="18" width="88" height="20" rx="10" fill="#2E265C" stroke="#222742"/><text class="mono" x="374" y="32" font-size="10.5" font-weight="700" text-anchor="middle" fill="#A78BFA">Sample data</text><text class="sans" x="22" y="62" font-size="13" fill="#969EC2">Sample cybersecurity &amp; CTF practice writeups</text><circle cx="28" cy="88" r="5" fill="#A78BFA"/><text class="mono" x="40" y="92" font-size="12" fill="#F4F5FC">Python</text><rect x="22" y="108" width="46" height="22" rx="6" fill="#161A2E"/><text class="mono" x="45.0" y="123" font-size="11" text-anchor="middle" fill="#969EC2">#ctf</text><rect x="76" y="108" width="76.0" height="22" rx="6" fill="#161A2E"/><text class="mono" x="114.0" y="123" font-size="11" text-anchor="middle" fill="#969EC2">#security</text><rect x="160.0" y="108" width="61.0" height="22" rx="6" fill="#161A2E"/><text class="mono" x="190.5" y="123" font-size="11" text-anchor="middle" fill="#969EC2">#python</text>
+  </g>
+</svg>

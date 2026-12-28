@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 52" width="214" height="52" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="212" height="50" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    
+  </style>
+  <rect x="1" y="1" width="212" height="50" rx="12" fill="#0B0D18" stroke="#222742" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<g transform="translate(20, 14) scale(1.0)"><path d="M9 19c-4 1.2-4-2-6-2.5m12 4.5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1-.3-3.3 1.2a11.3 11.3 0 00-6 0C6.2 4.7 5.2 5 5.2 5a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 003.8 11.4c0 4.6 2.7 5.7 5.5 6-.6.5-.6 1.2-.5 2V21" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="mono" x="54" y="31" font-size="14" font-weight="700" fill="#F4F5FC">GitHub</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="438" height="248" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes dropBlock { 0% { opacity: 0; transform: translateY(-38px); } 100% { opacity: 1; transform: translateY(0); } }
+@keyframes fadeNum { 0% { opacity: 0; } 100% { opacity: 1; } }
+.blk { opacity: 0; animation: dropBlock 0.35s cubic-bezier(0.2,0.8,0.2,1) forwards; }
+.num { opacity: 0; animation: fadeNum 0.35s ease-out forwards; }
+  </style>
+  <rect x="1" y="1" width="438" height="248" rx="12" fill="#0B0D18" stroke="#222742" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<text class="mono" x="24" y="32" font-size="13" font-weight="700" fill="#969EC2">STATS · LOG SCALE</text>
+<rect class="blk" style="animation-delay:0.00s" x="40" y="191" width="46" height="12" rx="3" fill="#2E265C"/>
+<rect class="blk" style="animation-delay:0.06s" x="40" y="176" width="46" height="12" rx="3" fill="#2E265C"/>
+<rect class="blk" style="animation-delay:0.12s" x="40" y="161" width="46" height="12" rx="3" fill="#4F46E5"/>
+<rect class="blk" style="animation-delay:0.18s" x="40" y="146" width="46" height="12" rx="3" fill="#4F46E5"/>
+<rect class="blk" style="animation-delay:0.24s" x="40" y="131" width="46" height="12" rx="3" fill="#3B82F6"/>
+<rect class="blk" style="animation-delay:0.30s" x="40" y="116" width="46" height="12" rx="3" fill="#3B82F6"/>
+<rect class="blk" style="animation-delay:0.36s" x="40" y="101" width="46" height="12" rx="3" fill="#A78BFA"/>
+<text class="mono num" style="animation-delay:0.57s" x="63.0" y="93" font-size="14" font-weight="700" text-anchor="middle" fill="#F4F5FC">7</text><text class="sans" x="63.0" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="#969EC2">Commits</text>
+<rect x="118" y="194" width="46" height="12" rx="3" fill="none" stroke="#222742" stroke-dasharray="3 3"/>
+<text class="mono num" style="animation-delay:0.25s" x="141.0" y="184" font-size="14" font-weight="700" text-anchor="middle" fill="#F4F5FC">0</text><text class="sans" x="141.0" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="#969EC2">PRs</text>
+<rect x="196" y="194" width="46" height="12" rx="3" fill="none" stroke="#222742" stroke-dasharray="3 3"/>
+<text class="mono num" style="animation-delay:0.35s" x="219.0" y="184" font-size="14" font-weight="700" text-anchor="middle" fill="#F4F5FC">0</text><text class="sans" x="219.0" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="#969EC2">Issues</text>
+<rect x="274" y="194" width="46" height="12" rx="3" fill="none" stroke="#222742" stroke-dasharray="3 3"/>
+<text class="mono num" style="animation-delay:0.45s" x="297.0" y="184" font-size="14" font-weight="700" text-anchor="middle" fill="#F4F5FC">0</text><text class="sans" x="297.0" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="#969EC2">Stars</text>
+<rect class="blk" style="animation-delay:0.40s" x="352" y="191" width="46" height="12" rx="3" fill="#2E265C"/>
+<rect class="blk" style="animation-delay:0.46s" x="352" y="176" width="46" height="12" rx="3" fill="#4F46E5"/>
+<rect class="blk" style="animation-delay:0.52s" x="352" y="161" width="46" height="12" rx="3" fill="#A78BFA"/>
+<text class="mono num" style="animation-delay:0.73s" x="375.0" y="153" font-size="14" font-weight="700" text-anchor="middle" fill="#F4F5FC">2</text><text class="sans" x="375.0" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="#969EC2">Repos</text>
+  </g>
+</svg>

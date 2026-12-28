@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="438" height="146" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    
+  </style>
+  <rect x="1" y="1" width="438" height="146" rx="12" fill="#F4F5FC" stroke="#D8DCF0" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<text class="mono" x="22" y="34" font-size="15.5" font-weight="700" fill="#11152C">lilith-dotfiles</text><rect x="330" y="18" width="88" height="20" rx="10" fill="#C4B5FD" stroke="#D8DCF0"/><text class="mono" x="374" y="32" font-size="10.5" font-weight="700" text-anchor="middle" fill="#4F46E5">Sample data</text><text class="sans" x="22" y="62" font-size="13" fill="#5B6285">Sample Gentoo Linux &amp; LilithWM dotfiles setup</text><circle cx="28" cy="88" r="5" fill="#4F46E5"/><text class="mono" x="40" y="92" font-size="12" fill="#11152C">Shell</text><rect x="22" y="108" width="61.0" height="22" rx="6" fill="#E6E9F8"/><text class="mono" x="52.5" y="123" font-size="11" text-anchor="middle" fill="#5B6285">#gentoo</text><rect x="91.0" y="108" width="76.0" height="22" rx="6" fill="#E6E9F8"/><text class="mono" x="129.0" y="123" font-size="11" text-anchor="middle" fill="#5B6285">#lilithwm</text><rect x="175.0" y="108" width="46" height="22" rx="6" fill="#E6E9F8"/><text class="mono" x="198.0" y="123" font-size="11" text-anchor="middle" fill="#5B6285">#zsh</text>
+  </g>
+</svg>

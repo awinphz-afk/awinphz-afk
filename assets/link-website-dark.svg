@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 52" width="214" height="52" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="212" height="50" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    
+  </style>
+  <rect x="1" y="1" width="212" height="50" rx="12" fill="#0B0D18" stroke="#222742" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<g transform="translate(20, 14) scale(1.0)"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm-9 9h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="mono" x="54" y="31" font-size="14" font-weight="700" fill="#F4F5FC">Website</text>
+  </g>
+</svg>

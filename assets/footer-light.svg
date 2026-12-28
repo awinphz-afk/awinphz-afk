@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 68" width="896" height="68" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="894" height="66" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes fillBar { 0%, 10% { opacity: 0.2; } 30%, 100% { opacity: 1; } }
+@keyframes showDone { 0%, 68% { opacity: 0; } 82%, 100% { opacity: 1; } }
+.fsq { opacity: 0.2; animation: fillBar 4s ease-out forwards; }
+.done { opacity: 0; animation: showDone 4s ease-out forwards; }
+  </style>
+  <rect x="1" y="1" width="894" height="66" rx="12" fill="#F4F5FC" stroke="#D8DCF0" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<text class="mono" x="28" y="41" font-size="14" font-weight="700" fill="#11152C">$ git push origin main</text>
+<rect class="fsq" style="animation-delay:0.10s" x="260" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.21s" x="278" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.32s" x="296" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.43s" x="314" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.54s" x="332" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.65s" x="350" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.76s" x="368" y="27" width="14" height="14" rx="3" fill="#C4B5FD"/>
+<rect class="fsq" style="animation-delay:0.87s" x="386" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:0.98s" x="404" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:1.09s" x="422" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:1.20s" x="440" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:1.31s" x="458" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:1.42s" x="476" y="27" width="14" height="14" rx="3" fill="#818CF8"/>
+<rect class="fsq" style="animation-delay:1.53s" x="494" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:1.64s" x="512" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:1.75s" x="530" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:1.86s" x="548" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:1.97s" x="566" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:2.08s" x="584" y="27" width="14" height="14" rx="3" fill="#3B82F6"/>
+<rect class="fsq" style="animation-delay:2.19s" x="602" y="27" width="14" height="14" rx="3" fill="#1D4ED8"/>
+<text class="mono done" x="868" y="41" font-size="13.5" font-weight="700" text-anchor="end" fill="#4F46E5">Everything up-to-date</text>
+  </g>
+</svg>

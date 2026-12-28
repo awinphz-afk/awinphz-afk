@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 248" width="896" height="248" role="img">
+  <defs>
+    <clipPath id="card-clip"><rect x="1" y="1" width="894" height="246" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes drawLine { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+@keyframes fadeRow { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.branch { stroke-dasharray: 220; stroke-dashoffset: 220; animation: drawLine 1.4s ease-out forwards; }
+.crow { opacity: 0; animation: fadeRow 0.45s ease-out forwards; }
+  </style>
+  <rect x="1" y="1" width="894" height="246" rx="12" fill="#F4F5FC" stroke="#D8DCF0" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip)">
+<text class="mono" x="28" y="34" font-size="13" font-weight="700" fill="#5B6285">$ git log --graph --oneline</text>
+<line class="branch" x1="42" y1="68" x2="42" y2="212" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round"/>
+<g class="crow" style="animation-delay:0.15s"><circle cx="42" cy="68" r="6" fill="#F4F5FC" stroke="#4F46E5" stroke-width="3"/><text class="mono" x="62" y="72" font-size="13.5" font-weight="700" fill="#4F46E5">ce599e3</text><rect x="136" y="57" width="118" height="22" rx="5" fill="#C4B5FD" stroke="#4F46E5" stroke-width="1"/><text class="mono" x="144" y="72" font-size="12" font-weight="700" fill="#4F46E5">(HEAD -&gt; main)</text><text class="sans" x="264" y="72" font-size="14" fill="#11152C">Arwinn — Part-time student exploring Linux, CS &amp; Cybersecurity</text><text class="mono" x="868" y="72" font-size="12.5" text-anchor="end" fill="#5B6285">2026-12-28</text></g>
+<g class="crow" style="animation-delay:0.47s"><circle cx="42" cy="114" r="6" fill="#F4F5FC" stroke="#4F46E5" stroke-width="3"/><text class="mono" x="62" y="118" font-size="13.5" font-weight="700" fill="#4F46E5">4ee0573</text><text class="sans" x="136" y="118" font-size="14" fill="#11152C">System: Gentoo Linux, Arch Linux, Parrot OS, LilithWM, Zsh, Git</text><text class="mono" x="868" y="118" font-size="12.5" text-anchor="end" fill="#5B6285">2026-12-27</text></g>
+<g class="crow" style="animation-delay:0.79s"><circle cx="42" cy="160" r="6" fill="#F4F5FC" stroke="#4F46E5" stroke-width="3"/><text class="mono" x="62" y="164" font-size="13.5" font-weight="700" fill="#4F46E5">2fdb873</text><text class="sans" x="136" y="164" font-size="14" fill="#11152C">Languages &amp; Interests: C++, Python, FOSS &amp; CTF</text><text class="mono" x="868" y="164" font-size="12.5" text-anchor="end" fill="#5B6285">2026-12-26</text></g>
+<g class="crow" style="animation-delay:1.11s"><circle cx="42" cy="206" r="6" fill="#F4F5FC" stroke="#4F46E5" stroke-width="3"/><text class="mono" x="62" y="210" font-size="13.5" font-weight="700" fill="#4F46E5">8d3f5d4</text><text class="sans" x="136" y="210" font-size="14" fill="#11152C">Joined GitHub as @awinphz-afk</text><text class="mono" x="868" y="210" font-size="12.5" text-anchor="end" fill="#5B6285">2026-12-25</text></g>
+  </g>
+</svg>

@@ -1,32 +1,19 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,25:c77dff,50:4cc9f0,75:80ed99,100:ffd166&height=170&section=header&text=Hi,%20I'm%20awinphz-afk&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Linux%20%E2%80%A2%20Web%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=16" width="100%" alt="Header banner" />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Arwinn Header" src="assets/header-light.svg" width="100%"></picture></p>
 
-  <a href="https://github.com/awinphz-afk">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=650&lines=Exploring+Linux+systems%2C+web+%26+open-source+tools;T%C3%ACm+hi%E1%BB%83u+Linux%2C+ph%C3%A1t+tri%E1%BB%83n+web+%26+m%C3%A3+ngu%E1%BB%93n+m%E1%BB%9F" alt="Typing SVG" />
-  </a>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img alt="About Git Graph" src="assets/about-light.svg" width="100%"></picture></p>
 
-  <p>
-    <img src="https://img.shields.io/badge/Gentoo_Linux-54487A?style=for-the-badge&logo=gentoo&logoColor=white" alt="Gentoo Linux" />
-    <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
-    <img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=black" alt="Parrot OS" />
-    <img src="https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  </p>
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Tech Stack" src="assets/stack-light.svg" width="100%"></picture></p>
 
-## My interest
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="GitHub Stats" src="assets/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Languages" src="assets/languages-light.svg" width="49%"></picture></p>
 
-- **System** Gentoo Linux, LilithWM.
-- **Languages:** C++, Python.
-- **FOSS**
-- **Computer Science, Cybersecurity**
-- **CTF**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img alt="Contribution Streak" src="assets/streak-light.svg" width="100%"></picture></p>
 
-## Contact me
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-header-dark.svg"><img alt="Projects" src="assets/projects-header-light.svg" width="100%"></picture></p>
 
-- **Email:** [awinphz@gmail.com](mailto:awinphz@gmail.com)
-- **Website:** [awinphz-afk.github.io](https://awinphz-afk.github.io) ([repo](https://github.com/awinphz-afk/awinphz-afk.github.io))
-- **GitHub:** [@awinphz-afk](https://github.com/awinphz-afk)
+<p align="center"><a href="https://github.com/awinphz-afk/awinphz-afk.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><img alt="awinphz-afk.github.io" src="assets/project-1-light.svg" width="49%"></picture></a> <a href="https://github.com/awinphz-afk/awinphz-afk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><img alt="awinphz-afk" src="assets/project-2-light.svg" width="49%"></picture></a></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd166,25:80ed99,50:4cc9f0,75:c77dff,100:ff6b6b&height=100&section=footer" width="100%" alt="Footer wave" />
+<p align="center"><a href="https://github.com/awinphz-afk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><img alt="lilith-dotfiles (Sample)" src="assets/project-3-light.svg" width="49%"></picture></a> <a href="https://github.com/awinphz-afk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><img alt="ctf-notes (Sample)" src="assets/project-4-light.svg" width="49%"></picture></a></p>
+
+<p align="center"><a href="mailto:awinphz@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img alt="Email" src="assets/link-email-light.svg" width="23.5%"></picture></a> <a href="https://awinphz-afk.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img alt="Website" src="assets/link-website-light.svg" width="23.5%"></picture></a> <a href="https://github.com/awinphz-afk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg"><img alt="GitHub" src="assets/link-github-light.svg" width="23.5%"></picture></a> <a href="https://github.com/awinphz-afk/awinphz-afk.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-repo-dark.svg"><img alt="Site Repo" src="assets/link-repo-light.svg" width="23.5%"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img alt="git push origin main" src="assets/footer-light.svg" width="100%"></picture></p>
